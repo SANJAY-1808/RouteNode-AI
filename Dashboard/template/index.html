@@ -1,1 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RouteNode AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='CSS/style.css') }}">
+</head>
+<body>
 
+    <header>
+        <h1>RouteNode AI</h1>
+        <p>Predict. Detect. Warn. Protect.</p>
+        <span id="system-status">Checking system...</span>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Vehicle Detection</h2>
+            <div id="vehicle-data">
+                Waiting for vehicle data...
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Intersection Risk Analysis</h2>
+            <div id="risk-level">Waiting for analysis...</div>
+        </section>
+
+        <section class="card">
+            <h2>System Information</h2>
+            <p>Mode: Software Simulation</p>
+            <p>Hardware: Not Connected</p>
+            <p>Network: Local Backend</p>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='Js/script.js') }}"></script>
+</body>
+</html>
