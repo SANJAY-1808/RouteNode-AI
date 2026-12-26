@@ -1,4 +1,4 @@
-###RouteNode AI 🚦
+RouteNode AI
 
 AI-Powered Rural Intersection Safety System
 
