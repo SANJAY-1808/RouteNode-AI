@@ -1,6 +1,13 @@
+from pathlib import Path
 from flask import Flask, render_template, jsonify
 
-app = Flask(__name__)
+ROOT_DIR = Path(__file__).resolve().parents[2]
+
+app = Flask(
+    __name__,
+    template_folder=str(ROOT_DIR / "Dashboard" / "templates"),
+    static_folder=str(ROOT_DIR / "Dashboard" / "static")
+)
 
 @app.route("/")
 def home():
