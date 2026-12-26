@@ -98,8 +98,10 @@ Software Architecture
      Event history and test result storage
 
 5)OpenCV:
-     Computer vision integration 6)HTML,CSS,Javascript:
-     Interaction for user
+     Computer vision integration 
+
+6)HTML,CSS,Javascript:
+     Interaction for user from outside 
 
 Development Priorities
 
