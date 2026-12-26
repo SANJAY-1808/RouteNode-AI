@@ -140,6 +140,22 @@ Safety Disclaimer
 
 RouteNode AI is an experimental educational prototype intended for controlled demonstrations. It must not be installed on public roads or connected to real traffic enforcement systems. Its warnings are not a substitute for certified road-safety infrastructure.
 
+Team details:
+
+Team Name:Team CIT
+
+Sanjay — Team Captain
+
+Hariharaprasad — Member
+
+Madhiamuthan — Member
+
+Nidish Kannan — Member
+
+Department: B.Tech Information Technology
+
+Institution: Chennai Institute of Technology
+
 ---
 
 RouteNode AI — Predict. Detect. Warn. Protect.
