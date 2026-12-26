@@ -136,6 +136,9 @@ Project Goals
 - Provide timely warnings through local hardware.
 - Maintain essential warning functionality without internet access.
 
+- **Wokwi Simulation:** [Open Simulation]
+https://wokwi.com/projects/484465696865794049
+
 Safety Disclaimer
 
 RouteNode AI is an experimental educational prototype intended for controlled demonstrations. It must not be installed on public roads or connected to real traffic enforcement systems. Its warnings are not a substitute for certified road-safety infrastructure.
