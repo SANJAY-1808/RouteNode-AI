@@ -5,6 +5,10 @@ async function loadDashboard() {
             fetch("/risk")
         ]);
 
+        if (!vehicleResponse.ok || !riskResponse.ok) {
+            throw new Error("API request failed");
+        }
+
         const vehicles = await vehicleResponse.json();
         const risk = await riskResponse.json();
 
@@ -32,4 +36,7 @@ async function loadDashboard() {
     }
 }
 
+checkSystem();
 loadDashboard();
+
+setInterval(loadDashboard, 5000);
