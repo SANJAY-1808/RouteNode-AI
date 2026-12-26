@@ -20,44 +20,65 @@ A key design principle is that essential warning functions operate locally witho
 How It Works
 
 1.Detect: Identify vehicles approaching        from the main road and side road.
+
 2.Track: Monitor vehicle direction, distance and speed where supported by the sensors.
+
 3.Predict: Estimate vehicle arrival times and identify potential conflicts.
+
 4.Warn: Activate LED indicators, a display and a buzzer based on the assessed risk.
+
 5.Fail Safe: Detect sensor faults and display a caution state instead of incorrectly indicating that the junction is clear.
+
 6.Record: Store vehicle detections, warning events and system-health information.
 
 Key Features
 
 1.Vehicle Detection: Detects approaching vehicles using sensors.
+
 2.Conflict Prediction: Estimates arrival times to identify potential intersection conflicts.
+
 3.Adaptive Warning System: Provides caution and high-risk warnings based on tested prototype rules.
+
 4.False-Trigger Filtering: Uses direction, distance, speed and confirmation checks to reduce unnecessary alerts.
+
 5.Sensor Health Monitoring: Identifies sensor failures and activates a fault/caution state.
+
 6.Offline Operation: Keeps essential warning functions independent of internet connectivity.
+
 7.Event Dashboard: Displays vehicle detections, warning levels and system status.
 
 Optional Future Features
 
 **Camera-based AI detection of pedestrians, cyclists and animals.
+
 **Visibility monitoring for foggy conditions.
+
 **Solar charging and battery backup.
+
 **Junction risk-ranking dashboard.
+
 **Local phone notifications and future V2X integration.
 
 Hardware Architecture
 
 1)ESP32:
      Main controller
+
 2)Ultrasonic/IR Sensors:
      Vehicle presence and distance             detection.
+
 3)Radar Module:
      Advanced vehicle detection 
+
 4)Led Indicator:
      Visual alerts
+
 5)Buzzer:
      Warning sound
+
 6)Camera:
      AI based road user detection 
+
 7)Battery:
      Back up power supply 
 
@@ -66,15 +87,18 @@ Software Architecture
 
 1)Python:
      Risk calculation and data processing 
+
 2)C/C++:
      For coding in ESP32
+
 3)Flask:
      Backend and dashboard server
+
 4)SQLite:
      Event history and test result storage
+
 5)OpenCV:
-     Computer vision integration 
-6)HTML,CSS,Javascript:
+     Computer vision integration 6)HTML,CSS,Javascript:
      Interaction for user
 
 Development Priorities
